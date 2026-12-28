@@ -8,7 +8,7 @@
 - 💻 Currently architecting AI-powered systems at Fortune 500 scale—from LLM integrations to ML infrastructure. I hold [a patent](https://patents.justia.com/patent/20180232644) in the space.
 - 📊 I love exploring customer behavior through data and bringing insights to life through technology.
 - 🥇 My [BHAG](https://www.jimcollins.com/concepts/bhag.html): Join a think tank that facilitates valuable tech ideas with global impact.
-- ☕️ In my free time: brewing lattes, automating my home, coding productivity tools, and creating art ([3D prints](https://3d-models.bytesofpurpose.com/), [geometric designs](https://art.bytesofpurpose.com/), etc) programmatically!
+- ☕️ In my free time: brewing lattes, automating my home, coding productivity tools, and creating art ([3D prints](https://blog.bytesofpurpose.com/3d-models/), [geometric designs](https://blog.bytesofpurpose.com/sacred-patterns/), etc) programmatically!
 - ⛽ **What fuels me**: Growth mindset, design thinking, fearless experimentation, and zero fear of failure.
 - 🎓 UT Dallas grad (Computer Engineering + Business Administration minor)
 - 📫 Reach me via [email](mailto:contact.omar.eid+github@gmail.com) | Check out my [portfolio](https://www.bytesofpurpose.com/) and [blog](https://blog.bytesofpurpose.com/)
@@ -16,7 +16,7 @@
 ### 🧰 Toolbox
 <p align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="aws" width="45" height="45"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="docker" width="45" height="45"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="kubernetes" width="45" height="45"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="linux" width="45" height="45"/>       
@@ -47,9 +47,15 @@
 </p>
 
 ### Featured Projects
-[![Tidy MCP](https://github-readme-stats.vercel.app/api/pin/?username=omars-lab&repo=tidy-mcp&description_lines_count=2)](https://github.com/omars-lab/tidy-mcp)
-[![Prompt Catalog](https://github-readme-stats.vercel.app/api/pin/?username=omars-lab&repo=prompts&description_lines_count=2)](https://github.com/omars-lab/prompts)
-[![Blog](https://github-readme-stats.vercel.app/api/pin/?username=omars-lab&repo=omars-lab.github.io&description_lines_count=2)](https://github.com/omars-lab/omars-lab.github.io)
+
+| Project | What it is |
+|---|---|
+| [Claude Code plugins](https://github.com/omars-lab/claude-code-plugins) | A development loop that ends only when your own check passes, one session that manages the others, and tests for which instructions matter |
+| [Review MD](https://github.com/omars-lab/review-md) | An Obsidian plugin for reviewing rendered Markdown like code, with threads an AI agent can answer |
+| [Knowledge Agents](https://github.com/omars-lab/knowledge-agents) | The key questions in AI and who answers them, plus a Claude agent for personal notes |
+| [Hifth](https://github.com/omars-lab/hifth) | A phone-first web app for people memorizing the Qur'an |
+| [Bytes of Purpose](https://blog.bytesofpurpose.com/) | My blog |
+| [3D Model Gallery](https://blog.bytesofpurpose.com/3d-models/) | Islamic geometric art as 3D-printable models, written as code |
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
