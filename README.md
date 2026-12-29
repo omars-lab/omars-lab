@@ -54,6 +54,7 @@
 | [Review MD](https://github.com/omars-lab/review-md) | An Obsidian plugin for reviewing rendered Markdown like code, with threads an AI agent can answer |
 | [Knowledge Agents](https://github.com/omars-lab/knowledge-agents) | The key questions in AI and who answers them, plus a Claude agent for personal notes |
 | [Hifth](https://github.com/omars-lab/hifth) | A phone-first web app for people memorizing the Qur'an |
+| [Claude Clock](https://github.com/omars-lab/claude-clock) | A highlight reel of Claude Code work on a LaMetric pixel clock |
 | [Bytes of Purpose](https://blog.bytesofpurpose.com/) | My blog |
 | [3D Model Gallery](https://blog.bytesofpurpose.com/3d-models/) | Islamic geometric art as 3D-printable models, written as code |
 
